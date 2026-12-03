@@ -29,7 +29,7 @@
     "postgres": "4.1.1",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "stripe": "20.4.0",
+    "stripe": "20.4.1",
     "tailwindcss": "4.1.18"
   },
   "devDependencies": {
